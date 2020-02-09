@@ -9,4 +9,8 @@
 ## Namensgebung für die Animationen
 `<Aktion><Richtung>` z.B.: `walkdown`
 
+## Geschwindigkeit
+* Playback Options --> Speed
+
 ## Skript
+siehe Player-Skript

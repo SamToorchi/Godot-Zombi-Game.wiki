@@ -14,6 +14,7 @@ func movement_loop():
 	move_and_slide(motion, Vector2(0,0))
 
 func damage_loop():
+        # kleine zeitliche Puffer, bis Hitstun wieder auf 0 ist
 	if hitstun > 0:
 		hitstun -= 1
 	for body in $hitbox.get_overlapping_bodies():

@@ -26,3 +26,9 @@ func rand():
 		4: 
 			return down
 ```
+
+#### Berührungen der Areas erkennen und Aktionen ausführen:
+```
+for body in $Area2D.get_overlapping_bodies():
+       print("Körper haben sich berüht")
+```

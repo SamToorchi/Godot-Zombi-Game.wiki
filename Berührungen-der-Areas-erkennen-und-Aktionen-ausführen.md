@@ -1,0 +1,1 @@
+`for body in $Area2D.get_overlapping_bodies():`

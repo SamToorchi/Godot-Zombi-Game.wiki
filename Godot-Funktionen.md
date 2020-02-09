@@ -5,4 +5,5 @@
 ```
 if is_on_wall():
       if spritedir == "left" and test_move(transform, Vector2(-1, 0)):
+            print("collision on the left wall found")
 ```

@@ -2,8 +2,12 @@
 
 ## Struktur
 * KinematicBody2D
+    * AnimationPlayer
     * Sprite --> Texture
     * CollisionShape2D --> Shape --> new Rectangle
+    * Area2D
+        * CollisionShape2D (muss das Objekt vollständig decken)
+
 
 ## Skript
 ```

@@ -10,3 +10,19 @@ if is_on_wall():
 
 ##### Variablen für jede Szene separat festlegen bzw. die allgemeine Variablen überschreiben:
 `export(int) var SPEED = 0`
+
+#### random-Funktion
+max.: 4, min.: 1
+```
+func rand():
+	var d = randi() % 4 + 1
+	match d:
+		1:
+			return left
+		2: 
+			return right
+		3:
+			return up
+		4: 
+			return down
+```

@@ -25,7 +25,7 @@ func damage_loop():
 			health -= body.get("DAMAGE")
 			hitstun = 10
 			# man nimmt seine aktuelle Position und subtraiert mit der Position der Body and der Berührungspunkt
-			knockdir = transform.origin - body.transform.origin
+			knockdir = global_transform.origin - body.global_transform.origin
 
 ```
 

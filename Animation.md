@@ -33,7 +33,7 @@ func destroy(animation):
 			#Animation laden und inizialisieren
 			var death_animation = preload("res://scene/enemy_death.tscn").instance()
 			#Animation in der Szene einbinden
-			get_parent().get_child(death_animation)
+			get_parent().add_child(death_animation)
 			#Position der Animation festlegen
 			death_animation.global_transform = global_transform
 ```

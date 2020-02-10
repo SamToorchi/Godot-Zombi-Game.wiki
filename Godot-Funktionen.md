@@ -32,3 +32,6 @@ func rand():
 for body in $Area2D.get_overlapping_bodies():
        print("Körper haben sich berüht")
 ```
+
+#### Objekt löscht sich selbst
+`queue_free()`

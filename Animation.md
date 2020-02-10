@@ -16,6 +16,9 @@
 siehe Player-Skript
 
 ## Animation nach einer bestimmten Aktion abspielen lassen
+zuerst die Animation in einer extra-Szene einbauen
+* Node2D
+    * AnimationPlayer
 ##### enemy_death.gd
 ```
 extends Node2D

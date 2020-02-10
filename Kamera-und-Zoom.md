@@ -5,6 +5,7 @@
 1. Die Kameraposition ändern: Area2D --> Transform --> Position (80,80)
 2. Die Kameraszene in der Hauptszene einbetten
 3. Kameraeinstellungen --> Current aktivieren
+4. Anchor mode --> Drag Center
 
 
 ## Skript

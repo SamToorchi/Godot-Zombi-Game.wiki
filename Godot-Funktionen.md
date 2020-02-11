@@ -35,3 +35,6 @@ for body in $Area2D.get_overlapping_bodies():
 
 #### Objekt löscht sich selbst
 `queue_free()`
+
+#### Variablen über Inspektor kontrollieren
+`export var Variable`
